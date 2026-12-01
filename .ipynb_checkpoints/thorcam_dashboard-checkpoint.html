@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><title>ThorCam run monitor</title>
+<style>body{font:18px system-ui;max-width:820px;margin:2em auto;padding:1em}button{padding:.6em}img{max-width:100%}pre{white-space:pre-wrap}</style>
+<h1>ThorCam run monitor</h1><p>Camera 33834 · 10 ms exposure · one capture every 2 seconds</p>
+<button id="start" disabled>Start 10-frame demo</button> <button id="stop" disabled>Stop current run</button>
+<strong id="state">Connecting…</strong><pre id="details"></pre><p id="error" role="alert"></p>
+<img id="pic" hidden alt="Latest frame, auto-scaled contrast"><p>Preview contrast is scaled per frame. Saved PNGs retain sensor counts.</p>
+<script>
+const el=id=>document.getElementById(id); let current;
+async function refresh(){
+ try{const r=await fetch('/status',{signal:AbortSignal.timeout(3000)});if(!r.ok)throw Error();const s=await r.json(); current=s.id;
+ el('state').textContent=s.status+(s.id?` · ${s.saved}/${s.frames} saved`:'');
+ el('details').textContent=[s.id,s.retrieved_utc,s.latest_file,s.error].filter(Boolean).join('\n');
+ el('start').disabled=['running','stopping'].includes(s.status); el('stop').disabled=s.status!=='running';
+ el('pic').hidden=!s.saved; if(s.saved){const url=`/preview/${s.id}/${s.saved}`;if(el('pic').getAttribute('src')!==url)el('pic').src=url;}
+ }catch{el('state').textContent='Disconnected — run status unknown';el('start').disabled=el('stop').disabled=true;el('pic').hidden=true;}
+ setTimeout(refresh,500);
+}
+async function post(url,data){el('error').textContent='';try{const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json','X-ThorCam':'demo'},body:JSON.stringify(data)});if(!r.ok)throw Error(await r.text());}catch(e){el('error').textContent=String(e);}}
+el('start').onclick=()=>post('/runs',{frames:10});el('stop').onclick=()=>post('/stop',{id:current});refresh();
+</script>

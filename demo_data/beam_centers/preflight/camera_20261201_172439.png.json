@@ -1,0 +1,14 @@
+{
+  "serial": "33834",
+  "frame_number": 1,
+  "host_time_ns": 1796163879671879500,
+  "camera_time_ns": 563069000000,
+  "bit_depth": 10,
+  "exposure_us": 1013,
+  "sensor_type": "0",
+  "shape": [
+    1080,
+    1440
+  ],
+  "dtype": "uint16"
+}

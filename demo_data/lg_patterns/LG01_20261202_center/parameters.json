@@ -1,0 +1,17 @@
+{
+  "p": 0,
+  "ell": 1,
+  "cx": 1298.9552181750455,
+  "cy": 792.7102254807106,
+  "waist_px": 133.4680867457315,
+  "input_waists_px": [
+    215.65588294314495,
+    205.33551807035616
+  ],
+  "carrier_period_px": 16,
+  "shape": [
+    1200,
+    1920
+  ],
+  "calibration": "demo_data\\beam_centers\\hardware_two_width_20261202_153559_383522.json"
+}

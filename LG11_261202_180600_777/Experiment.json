@@ -1,0 +1,109 @@
+{
+  "CameraType": "CS165MU1",
+  "Settings": [
+    {
+      "Name": "CameraOptions",
+      "Setting": {
+        "Top": 0,
+        "Left": 0,
+        "Bottom": 1080,
+        "Right": 1440,
+        "BlackLevel": 1,
+        "HotPixelCorrectionThreshold": 0,
+        "AutoExposureTargetIntensity": 80,
+        "AutoExposureMaxSaturatedPixels": 2,
+        "AutoExposureIsUseGain": false,
+        "AutoExposureUpperLimit": 3000,
+        "SelectedAutoExposureModeItem": {
+          "Mode": 0
+        },
+        "AutoExposureModeItems": [
+          {
+            "Mode": 0
+          },
+          {
+            "Mode": 1
+          }
+        ],
+        "IsDurationEditable": false,
+        "IsHistogramCombine": true,
+        "HotPixelCorrectionEnabled": false,
+        "IsLedOn": true,
+        "IsEnableCapturingImageUpdate": false,
+        "IsCapturingWithoutCorrection": false,
+        "HardwareTrigger": 0
+      }
+    },
+    {
+      "Name": "CameraControls",
+      "Setting": {
+        "LockXY": true,
+        "ExposureTime": 0.296,
+        "Gain": 0,
+        "BinX": 1,
+        "BinY": 1,
+        "IsManualObjective": false,
+        "ObjectiveValue": 1,
+        "IsFrameRateControlEnabled": false,
+        "IsFrameRateControlPropertyEnabled": true,
+        "FrameRateControlValue": 34.815,
+        "PolarImageType": 1,
+        "SelectedDataRate": 0
+      }
+    },
+    {
+      "Name": "CaptureConfigurations",
+      "Setting": {
+        "ExperimentNote": "",
+        "PrefixName": "LG11",
+        "SaveFilePath": "C:\\Users\\fengxy\\Desktop",
+        "IntervalMs": 50,
+        "Duration": 0.05,
+        "Frames": 1,
+        "TriggerMode": 0,
+        "SingleFormat": 3,
+        "MultiFormat": 1,
+        "CaptureMode": 0
+      }
+    },
+    {
+      "Name": "TriggerControl",
+      "Setting": {
+        "TriggerMode": 0,
+        "FramesPerTrigger": 1,
+        "HardwareTriggerPolarity": 0,
+        "IsBulbMode": false,
+        "IsEEPEnabled": false,
+        "PulseWidthMs": 1
+      }
+    },
+    {
+      "Name": "ViewPort",
+      "Setting": {
+        "IsShowScale": false
+      }
+    },
+    {
+      "Name": "ColorControl",
+      "Setting": {
+        "CurrentColorSpace": 0,
+        "IsWBUseROI": false,
+        "IsWBOnePixel": false,
+        "ContinueWhiteBalance": false,
+        "ContinueWhiteBalanceCount": 1,
+        "IsLiving": false,
+        "Kr": 1,
+        "Kg": 1,
+        "Kb": 1,
+        "IsWBFullFrame": true
+      }
+    },
+    {
+      "Name": "PhysicalSize",
+      "Setting": {
+        "PhysicalWidthPerPixel": 3.45,
+        "PhysicalHeightPerPixel": 3.45
+      }
+    }
+  ]
+}
